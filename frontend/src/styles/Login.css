@@ -1,0 +1,165 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 0;
+    margin: 0;
+}
+
+main{
+    width: 100vw;
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.logo_app{
+    font-size: 70px;
+}
+
+.logo{
+    color:white;
+    height: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+.formContainer{
+    background-color: rgb(243, 242, 242);
+    height: 70%;
+    border-top-left-radius: 100px;
+    display: flex;
+    flex-direction: column;
+    padding: 0px 40px;
+}
+
+form{
+    margin-top: 5%;
+}
+
+h1{
+    text-align: center;
+    font-size: 40px;
+    margin-top: 10%;
+}
+
+.campo1 {
+  position: relative;
+  width: 100%;
+}
+
+.campo1 input {
+    color: gray;
+    width: 100%;
+    height: 60px;
+    padding: 25px 12px 6px;
+    font-size: 12px;
+    border: none;
+    border-top-left-radius:10px;
+    border-bottom-left-radius:10px;
+    border-bottom-right-radius:10px;
+    box-shadow: 2px 3px 4px rgba(123, 123, 123, 0.559);
+    box-sizing: border-box;
+}
+
+.campo1 label {
+  position: absolute;
+  left: 12px;
+  top: 25px;
+  color: #666;
+  pointer-events: none;
+  transition: 0.2s ease all;
+}
+
+.campo1 input:focus + label,
+.campo1 input:not(:placeholder-shown) + label {
+  top: 4px;
+  font-size: 12px;
+}
+
+.campo2 {
+  position: relative;
+  width: 100%;
+}
+
+.campo2 input {
+    color: gray;
+    width: 100%;
+    height: 60px;
+    padding: 25px 44px 6px 12px;
+    font-size: 12px;
+    border: none;
+    border-top-left-radius:10px;
+    border-bottom-left-radius:10px;
+    border-bottom-right-radius:10px;
+    box-shadow: 2px 3px 4px rgba(123, 123, 123, 0.559);
+    box-sizing: border-box;
+}
+
+.password-input-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.campo2 .toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: auto;
+    height: auto;
+    margin-top: 0;
+    padding: 4px;
+    background: transparent;
+    color: #666;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.campo2 .toggle-password .material-symbols-outlined {
+    font-size: 20px;
+}
+
+.campo2 label {
+  position: absolute;
+  left: 12px;
+  top: 25px;
+  color: #666;
+  pointer-events: none;
+  transition: 0.2s ease all;
+  z-index: 1;
+}
+
+.campo2 input:focus + label,
+.campo2 input:not(:placeholder-shown) + label {
+  top: 4px;
+  font-size: 12px;
+}
+
+
+button{
+    margin-top: 10%;
+    width: 100%;
+    height: 25%;
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    border-top-left-radius:10px;
+    border-bottom-left-radius:10px;
+    border-bottom-right-radius:10px;
+}
+
+a{
+    color: rgb(73, 73, 73);
+}
+.signup-section{
+    font-size: 20px;
+    text-align: center;
+}
+

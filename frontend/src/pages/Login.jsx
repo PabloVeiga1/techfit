@@ -1,0 +1,28 @@
+import "../styles/Login.css"
+import PasswordInput from "../components/PasswordInput"
+
+export default function Login(){
+    return (<main>
+        <div className="logo">
+            <span class="material-symbols-outlined logo_app">
+                fitness_center
+            </span>
+            <p style={{marginLeft: "15px"}}>TechFit</p>
+        </div>
+        <div className="formContainer">
+            <h1>Login</h1>
+            <form action="#">
+                <div className="campo1">
+                    <label htmlFor="email">Email:</label><br />
+                    <input type="email" name="email" required /><br />
+                </div>
+                <div className="campo2">
+                    <label htmlFor="senha">Senha:</label><br />
+                    <PasswordInput id="senha" name="senha" required /><br />
+                </div>
+                <button>Enviar</button>
+                <p className="signup-section">novo por aqui? <a href="cadastrar">cadastre-se</a></p>
+            </form>
+        </div>
+    </main>)
+}

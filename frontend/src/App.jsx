@@ -1,7 +1,7 @@
-export default function App(){
-  return(
+export default function(){
+  return (
     <>
-      <h1>TechFit</h1>
+      <h1>TechFite</h1>
     </>
   )
 }
