@@ -3,7 +3,7 @@ import "../styles/Login.css"
 import PasswordInput from "../components/PasswordInput"
 
 export default function Cadastrar(){
-    return (<main>
+    return (<main className="auth-page">
         <div className="logo">
             <span class="material-symbols-outlined logo_app">
                 fitness_center

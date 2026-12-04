@@ -1,9 +1,14 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { createBrowserRouter, Navigate, RouterProvider } from 'react-router-dom';
+import './index.css';
 import LoginPage from "./pages/Login"
 import Cadastrar from './pages/Cadastrar';
 import SplashScreen from './pages/SplashScreen';
+import DashBoard from './pages/Dashboard';
+import Relogio from './pages/Relogio';
+import Exercicios from './pages/Exercicios';
+
 const router = createBrowserRouter([
   {
     path: '/',
@@ -18,9 +23,17 @@ const router = createBrowserRouter([
     element: <Cadastrar /> 
   },
   {
-    path: '*',
-    element: <Navigate to="/" replace />
+    path: '/dashboard',
+    element: <DashBoard />
   },
+  {
+    path: '/relogio',
+    element: <Relogio />
+  },
+  {
+    path: '/exercicios',
+    element: <Exercicios />
+  }
 ]);
 
 ReactDOM.createRoot(document.getElementById('root')).render(
