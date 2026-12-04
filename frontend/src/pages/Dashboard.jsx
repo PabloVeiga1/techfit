@@ -2,6 +2,7 @@ import { useState } from "react"
 import "../styles/Dashboard.css"
 import ExerciseCard from "../components/ExerciseCard"
 import BottomNav from "../components/BottomNav"
+import PageHeader from "../components/PageHeader"
 
 const TREINOS_POR_DIA = {
     0: [
@@ -67,38 +68,38 @@ export default function DashBoard() {
 
     return (
         <main className="dashboard-page">
-            <div className="dashboard-header">
-                <h1>{diaDaSemana}</h1>
-                <p className="dashboard-date">
-                    {diaDoMes} de {mes}{ehHoje ? " - hoje" : ""}
-                </p>
+            <PageHeader
+                titulo={diaDaSemana}
+                subtitulo={`${diaDoMes} de ${mes}${ehHoje ? " - hoje" : ""}`}
+            />
+            <div className="dashboard-sheet">
+                <section className="dashboard-week">
+                    {semana.map(({ index, sigla, numero }) => {
+                        const ativo = index === diaSelecionado;
+                        return (
+                            <button
+                                key={sigla}
+                                type="button"
+                                className={ativo ? "dashboard-day dashboard-day-active" : "dashboard-day"}
+                                aria-pressed={ativo}
+                                onClick={() => setDiaSelecionado(index)}
+                            >
+                                <p>{sigla}</p>
+                                <p>{numero}</p>
+                            </button>
+                        );
+                    })}
+                </section>
+                <section className="dashboard-exercises">
+                    {exercicios.map((exercicio) => (
+                        <ExerciseCard
+                            key={`${diaSelecionado}-${exercicio.nome}`}
+                            {...exercicio}
+                        />
+                    ))}
+                </section>
+                <BottomNav />
             </div>
-            <section className="dashboard-week">
-                {semana.map(({ index, sigla, numero }) => {
-                    const ativo = index === diaSelecionado;
-                    return (
-                        <button
-                            key={sigla}
-                            type="button"
-                            className={ativo ? "dashboard-day dashboard-day-active" : "dashboard-day"}
-                            aria-pressed={ativo}
-                            onClick={() => setDiaSelecionado(index)}
-                        >
-                            <p>{sigla}</p>
-                            <p>{numero}</p>
-                        </button>
-                    );
-                })}
-            </section>
-            <section className="dashboard-exercises">
-                {exercicios.map((exercicio) => (
-                    <ExerciseCard
-                        key={`${diaSelecionado}-${exercicio.nome}`}
-                        {...exercicio}
-                    />
-                ))}
-            </section>
-            <BottomNav />
         </main>
     )
 }
