@@ -23,6 +23,8 @@ export default function Login(){
                 </div>
                 <button>Enviar</button>
                 <p className="signup-section">novo por aqui? <Link to="/cadastrar">cadastre-se</Link></p>
+                {/* Temporário: acesso direto ao dashboard sem autenticação */}
+                <p className="signup-section guest-access"><Link to="/dashboard">entrar como visitante</Link></p>
             </form>
         </div>
     </main>)
