@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 import "../styles/Login.css"
 import PasswordInput from "../components/PasswordInput"
 
@@ -21,7 +22,7 @@ export default function Login(){
                     <PasswordInput id="senha" name="senha" required /><br />
                 </div>
                 <button>Enviar</button>
-                <p className="signup-section">novo por aqui? <a href="cadastrar">cadastre-se</a></p>
+                <p className="signup-section">novo por aqui? <Link to="/cadastrar">cadastre-se</Link></p>
             </form>
         </div>
     </main>)
